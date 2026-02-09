@@ -1,0 +1,7 @@
+class MultiCatch {
+    public static void main(String[] a){
+        try{ int x=10/0; }
+        catch(ArithmeticException e){ System.out.println("Math Error"); }
+        catch(Exception e){ System.out.println("General Error"); }
+    }
+}
